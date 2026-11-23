@@ -35,5 +35,6 @@ hl.monitor({
     mode = "2560x1600@165.00Hz",
     position = "0x0",
     scale = 1.33,
+    bitdepth = 10,
     cm = "srgb",
 })

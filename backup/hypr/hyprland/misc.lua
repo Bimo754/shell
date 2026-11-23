@@ -21,6 +21,10 @@ hl.config({
     },
 
 
+    render = {
+        cm_auto_hdr = 0,
+    },
+
     debug = {
         error_position = 1
     }
