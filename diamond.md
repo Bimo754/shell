@@ -3,7 +3,9 @@
 ## Main apps
 
 ```sh
-sudo pacman -S --needed git gcc nano os-prober fastfetch man jq noto-fonts-emoji iptables unzip dnsmasq wget nftables linux-zen linux-zen-headers nvidia-open-dkms nvidia-utils dkms noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-dejavu hyprmod gnome-desktop-4 locate
+sudo pacman -S --needed git gcc nano os-prober fastfetch man jq noto-fonts-emoji iptables unzip dnsmasq wget nftables linux-zen linux-zen-headers nvidia-open-dkms nvidia-utils dkms noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-dejavu hyprmod gnome-desktop-4 locate pacman-contrib
+sudo systemctl enable --now nvidia-powerd.service
+sudo systemctl enable --now paccache.timer
 ```
 
 ## Bootloader: UKI (Unified Kernel Image - Zen kernel)
@@ -420,7 +422,7 @@ yay -S caido
 ## Installation
 
 ```sh
-yay -S seclists wireshark-qt feroxbuster dirsearch ffuf impacket bloodyad villian penelope openvpn remmina freerdp ligolo-ng apache sqlmap sublist3r docker docker-compose docker-buildx bc eaphammer ghidra fetch-git enum4linux zaproxy openbsd-netcat metasploit wpscan vulnapi php traceroute bind
+yay -S seclists wireshark-qt feroxbuster dirsearch ffuf impacket bloodyad villian penelope openvpn remmina freerdp ligolo-ng apache sqlmap sublist3r docker docker-compose docker-buildx bc eaphammer ghidra fetch-git enum4linux zaproxy openbsd-netcat metasploit wpscan vulnapi php traceroute bind ollama llama.cpp
 sudo systemctl start --now httpd
 ```
 
